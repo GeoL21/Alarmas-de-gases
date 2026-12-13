@@ -131,7 +131,8 @@ function toast(html, accion) {
 
 /** En PC (pantalla ancha) la app se ve en columnas. */
 const MQ_PC = window.matchMedia ? window.matchMedia('(min-width: 1024px)') : null;
-function esPC() { return !!(MQ_PC && MQ_PC.matches); }
+/** En modo vertical (selector del portal) se usa el diseño de celular aunque la pantalla sea ancha. */
+function esPC() { return !!(MQ_PC && MQ_PC.matches) && !document.documentElement.classList.contains('vert'); }
 
 /** Alto del encabezado fijo, para que el menú lateral y la vista previa queden debajo. */
 function medirArriba() {
@@ -2614,6 +2615,7 @@ function eventos() {
   if (MQ_PC) {
     const alCambiar = function() { medirArriba(); repintar(); };
     if (MQ_PC.addEventListener) MQ_PC.addEventListener('change', alCambiar); else if (MQ_PC.addListener) MQ_PC.addListener(alCambiar);
+    window.addEventListener('orientcambio', alCambiar);
   }
   window.addEventListener('resize', medirArriba);
 

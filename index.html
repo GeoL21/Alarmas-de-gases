@@ -12,6 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png?v=20261117">
 <link rel="apple-touch-icon" href="icon-192.png?v=20261117">
+<script>/* Orientación de pantalla compartida por las apps del portal (apps:orient = auto | v | h) */(function(){var d=document.documentElement;function f(){var m='auto';try{m=localStorage.getItem('apps:orient')||'auto'}catch(e){}var v=m==='v'||(m==='auto'&&innerHeight>innerWidth&&innerWidth>=700);if(d.classList.contains('vert')!==v){d.classList.toggle('vert',v);try{dispatchEvent(new Event('orientcambio'))}catch(e){}}}f();addEventListener('resize',f);addEventListener('storage',function(e){if(e.key==='apps:orient')f()});window.aplicarOrientApps=f;})();</script>
 <style>
 @font-face{font-family:"Plus Jakarta Sans";src:url("PlusJakartaSans.ttf") format("truetype");font-weight:200 800;font-display:swap}
 :root{
@@ -349,75 +350,75 @@ a.btn{text-decoration:none}
 .tabla-al .mini-foto{width:42px;height:42px;border-radius:8px}
 .tenue{color:#8B8F98}
 @media (min-width:1024px){
-  #app{max-width:none}
-  .principal{display:grid;grid-template-columns:228px minmax(0,1fr);align-items:start}
-  .arriba{grid-column:1/-1}
-  .cab{padding:12px 24px}
-  .cab h1{font-size:20px}
-  .franja{padding:8px 24px}
-  .nav{position:sticky;top:var(--alto-arriba,76px);left:auto;right:auto;bottom:auto;grid-column:1;grid-row:2;align-self:start;height:calc(100dvh - var(--alto-arriba,76px));border-top:0;border-right:1px solid var(--linea);padding:16px 12px;display:block;z-index:3}
-  .nav .dentro{display:flex;flex-direction:column;gap:4px;max-width:none}
-  .nav button{flex-direction:row;justify-content:flex-start;gap:12px;min-height:50px;padding:0 14px;border-radius:12px;font-size:15px}
-  .nav button:hover{background:var(--fondo)}
-  .nav button[aria-current="page"]{background:var(--vino-suave)}
-  .nav button[aria-current="page"]::before{top:12px;bottom:12px;left:0;right:auto;width:4px;height:auto;border-radius:0 4px 4px 0}
-  .nav .punto{position:static;margin-left:auto}
-  .cuerpo{grid-column:2;grid-row:2;padding:20px 28px 40px;gap:16px}
-  #vRegistrar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding-bottom:40px}
-  #vRegistrar>.instalar,#vRegistrar>.tira{grid-column:1/-1}
-  .col-reg,.col-pdf{display:flex;flex-direction:column;gap:16px;min-width:0}
-  .barra{position:sticky;bottom:16px;left:auto;right:auto;z-index:3;display:block;pointer-events:auto}
-  .barra .dentro{padding:0;background:none;max-width:none}
-  .toast{left:auto;right:28px;bottom:24px;justify-content:flex-end}
-  #vAlarmas{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 16px}
-  #vAlarmas .buscar{flex:1 1 240px;max-width:360px;min-height:46px}
-  #vAlarmas .scroll{flex:0 1 auto;margin:0;padding:0;overflow:visible;flex-wrap:wrap}
-  #listaAlarmas{flex:1 1 100%;min-width:0}
-  .tarjeta{padding:14px 16px}
-  .tit-tarjeta{margin-bottom:10px;font-size:15px}
-  .chip{min-height:38px;padding:0 14px;font-size:14px}
-  .chip.mini{min-height:36px}
-  #fCableRapido .chip{min-height:38px}
-  .seg button{min-height:40px;font-size:14px}
-  .piso{min-height:44px;font-size:16px}
-  .gas-t{min-height:62px}
-  .redondo{width:42px;height:42px}
-  .paso output{min-width:84px;font-size:17px}
-  .fila-estar{margin-top:12px}
-  .entrada{min-height:46px;font-size:16px;padding:10px 12px}
-  .metros .entrada{min-height:50px;font-size:24px}
-  .foto-btn{min-height:52px}
-  .foto-ok img,.foto-ok .sin-img{width:68px;height:68px}
-  .btn{min-height:48px}
-  .alcance button{min-height:52px}
-  .interruptor{min-height:52px}
-  #vPanel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
-  #pSede{grid-column:1/-1;max-width:520px}
-  #pCifras{grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr))}
-  #pAvance{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:28px}
-  #pAvance .avance+.avance{margin-top:0}
-  #pSeccionPisos{grid-column:1/-1}
-  #pTorre{display:none!important}
-  .mapa-pc{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:20px;align-items:start}
-  #vPdf{display:grid;grid-template-columns:minmax(340px,440px) minmax(0,1fr);align-items:start}
-  .col-vista{position:sticky;top:calc(var(--alto-arriba,76px) + 16px)}
-  .vista-pdf{display:block;background:#fff;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;height:calc(100dvh - var(--alto-arriba,76px) - 56px);min-height:420px}
-  .col-vista .resultado:not(.oculto)+.vista-pdf{height:calc(100dvh - var(--alto-arriba,76px) - 260px)}
-  .vista-pdf iframe{width:100%;height:100%;border:0;display:block}
-  .vista-pdf .vacio{height:100%;justify-content:center}
-  #vAjustes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
-  #vAjustes>.volver,#vAjustes>#ajVersion{grid-column:1/-1}
-  .pantalla{width:100%;max-width:460px;margin:0 auto}
+  :where(html:not(.vert)) #app{max-width:none}
+  :where(html:not(.vert)) .principal{display:grid;grid-template-columns:228px minmax(0,1fr);align-items:start}
+  :where(html:not(.vert)) .arriba{grid-column:1/-1}
+  :where(html:not(.vert)) .cab{padding:12px 24px}
+  :where(html:not(.vert)) .cab h1{font-size:20px}
+  :where(html:not(.vert)) .franja{padding:8px 24px}
+  :where(html:not(.vert)) .nav{position:sticky;top:var(--alto-arriba,76px);left:auto;right:auto;bottom:auto;grid-column:1;grid-row:2;align-self:start;height:calc(100dvh - var(--alto-arriba,76px));border-top:0;border-right:1px solid var(--linea);padding:16px 12px;display:block;z-index:3}
+  :where(html:not(.vert)) .nav .dentro{display:flex;flex-direction:column;gap:4px;max-width:none}
+  :where(html:not(.vert)) .nav button{flex-direction:row;justify-content:flex-start;gap:12px;min-height:50px;padding:0 14px;border-radius:12px;font-size:15px}
+  :where(html:not(.vert)) .nav button:hover{background:var(--fondo)}
+  :where(html:not(.vert)) .nav button[aria-current="page"]{background:var(--vino-suave)}
+  :where(html:not(.vert)) .nav button[aria-current="page"]::before{top:12px;bottom:12px;left:0;right:auto;width:4px;height:auto;border-radius:0 4px 4px 0}
+  :where(html:not(.vert)) .nav .punto{position:static;margin-left:auto}
+  :where(html:not(.vert)) .cuerpo{grid-column:2;grid-row:2;padding:20px 28px 40px;gap:16px}
+  :where(html:not(.vert)) #vRegistrar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;padding-bottom:40px}
+  :where(html:not(.vert)) #vRegistrar>.instalar,:where(html:not(.vert)) #vRegistrar>.tira{grid-column:1/-1}
+  :where(html:not(.vert)) .col-reg,:where(html:not(.vert)) .col-pdf{display:flex;flex-direction:column;gap:16px;min-width:0}
+  :where(html:not(.vert)) .barra{position:sticky;bottom:16px;left:auto;right:auto;z-index:3;display:block;pointer-events:auto}
+  :where(html:not(.vert)) .barra .dentro{padding:0;background:none;max-width:none}
+  :where(html:not(.vert)) .toast{left:auto;right:28px;bottom:24px;justify-content:flex-end}
+  :where(html:not(.vert)) #vAlarmas{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:12px 16px}
+  :where(html:not(.vert)) #vAlarmas .buscar{flex:1 1 240px;max-width:360px;min-height:46px}
+  :where(html:not(.vert)) #vAlarmas .scroll{flex:0 1 auto;margin:0;padding:0;overflow:visible;flex-wrap:wrap}
+  :where(html:not(.vert)) #listaAlarmas{flex:1 1 100%;min-width:0}
+  :where(html:not(.vert)) .tarjeta{padding:14px 16px}
+  :where(html:not(.vert)) .tit-tarjeta{margin-bottom:10px;font-size:15px}
+  :where(html:not(.vert)) .chip{min-height:38px;padding:0 14px;font-size:14px}
+  :where(html:not(.vert)) .chip.mini{min-height:36px}
+  :where(html:not(.vert)) #fCableRapido .chip{min-height:38px}
+  :where(html:not(.vert)) .seg button{min-height:40px;font-size:14px}
+  :where(html:not(.vert)) .piso{min-height:44px;font-size:16px}
+  :where(html:not(.vert)) .gas-t{min-height:62px}
+  :where(html:not(.vert)) .redondo{width:42px;height:42px}
+  :where(html:not(.vert)) .paso output{min-width:84px;font-size:17px}
+  :where(html:not(.vert)) .fila-estar{margin-top:12px}
+  :where(html:not(.vert)) .entrada{min-height:46px;font-size:16px;padding:10px 12px}
+  :where(html:not(.vert)) .metros .entrada{min-height:50px;font-size:24px}
+  :where(html:not(.vert)) .foto-btn{min-height:52px}
+  :where(html:not(.vert)) .foto-ok img,:where(html:not(.vert)) .foto-ok .sin-img{width:68px;height:68px}
+  :where(html:not(.vert)) .btn{min-height:48px}
+  :where(html:not(.vert)) .alcance button{min-height:52px}
+  :where(html:not(.vert)) .interruptor{min-height:52px}
+  :where(html:not(.vert)) #vPanel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  :where(html:not(.vert)) #pSede{grid-column:1/-1;max-width:520px}
+  :where(html:not(.vert)) #pCifras{grid-column:1/-1;grid-template-columns:repeat(4,minmax(0,1fr))}
+  :where(html:not(.vert)) #pAvance{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  :where(html:not(.vert)) #pAvance .avance+.avance{margin-top:0}
+  :where(html:not(.vert)) #pSeccionPisos{grid-column:1/-1}
+  :where(html:not(.vert)) #pTorre{display:none!important}
+  :where(html:not(.vert)) .mapa-pc{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(320px,1fr);gap:20px;align-items:start}
+  :where(html:not(.vert)) #vPdf{display:grid;grid-template-columns:minmax(340px,440px) minmax(0,1fr);align-items:start}
+  :where(html:not(.vert)) .col-vista{position:sticky;top:calc(var(--alto-arriba,76px) + 16px)}
+  :where(html:not(.vert)) .vista-pdf{display:block;background:#fff;border:1px solid var(--linea);border-radius:var(--radio);overflow:hidden;height:calc(100dvh - var(--alto-arriba,76px) - 56px);min-height:420px}
+  :where(html:not(.vert)) .col-vista .resultado:not(.oculto)+.vista-pdf{height:calc(100dvh - var(--alto-arriba,76px) - 260px)}
+  :where(html:not(.vert)) .vista-pdf iframe{width:100%;height:100%;border:0;display:block}
+  :where(html:not(.vert)) .vista-pdf .vacio{height:100%;justify-content:center}
+  :where(html:not(.vert)) #vAjustes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  :where(html:not(.vert)) #vAjustes>.volver,:where(html:not(.vert)) #vAjustes>#ajVersion{grid-column:1/-1}
+  :where(html:not(.vert)) .pantalla{width:100%;max-width:460px;margin:0 auto}
 }
 @media (hover:hover) and (min-width:1024px){
-  .chip:hover,.piso:hover,.alcance button:hover,.fila-piso:hover,.gas-t:hover,.redondo:hover{border-color:var(--vino)}
-  .btn:hover{background:var(--vino-suave)}
-  .btn.prin:hover{background:var(--vino-osc)}
-  .seg button:hover:not([aria-pressed="true"]){background:rgba(121,2,44,.08)}
-  .chip[aria-pressed="true"]:hover,.piso[aria-pressed="true"]:hover{border-color:var(--vino-osc)}
+  :where(html:not(.vert)) .chip:hover,:where(html:not(.vert)) .piso:hover,:where(html:not(.vert)) .alcance button:hover,:where(html:not(.vert)) .fila-piso:hover,:where(html:not(.vert)) .gas-t:hover,:where(html:not(.vert)) .redondo:hover{border-color:var(--vino)}
+  :where(html:not(.vert)) .btn:hover{background:var(--vino-suave)}
+  :where(html:not(.vert)) .btn.prin:hover{background:var(--vino-osc)}
+  :where(html:not(.vert)) .seg button:hover:not([aria-pressed="true"]){background:rgba(121,2,44,.08)}
+  :where(html:not(.vert)) .chip[aria-pressed="true"]:hover,:where(html:not(.vert)) .piso[aria-pressed="true"]:hover{border-color:var(--vino-osc)}
 }
 @media (min-width:1024px) and (max-width:1279px){
-  .tabla-al .col-obs,.tabla-al .col-tec{display:none}
+  :where(html:not(.vert)) .tabla-al .col-obs,:where(html:not(.vert)) .tabla-al .col-tec{display:none}
 }
 
 /* ---------- Movimiento (skill motion) ---------- */
@@ -540,23 +541,23 @@ details.tarjeta>summary{color:var(--tinta);font-weight:700}
 @media (prefers-reduced-motion:reduce){#vRegistrar>.col-reg>*,#vPanel>*,.listo{animation:none}}
 @media (max-width:359px){.cab h1{font-size:28px;line-height:34px}}
 @media (min-width:1024px){
-  .cab{padding:16px 28px 10px}
-  .nav{top:0;height:100dvh}
-  .col-vista{top:16px}
-  .cab h1{font-size:30px;line-height:36px;margin-top:10px}
-  .franja{margin:6px 28px 0}
-  .nav{background:var(--tarjeta);border-right:0;padding:16px 12px}
-  .nav button{border-radius:28px;font-weight:600;padding:0 18px;gap:14px}
-  .nav button .i{padding:0;background:none!important;width:22px;height:22px}
-  .nav button[aria-current="page"]{background:var(--vino-suave);color:var(--cont);font-weight:800}
-  .nav button:hover:not([aria-current="page"]){background:var(--tarjeta2)}
-  .secc{margin-top:0}
-  .tarjeta{padding:16px 18px}
+  :where(html:not(.vert)) .cab{padding:16px 28px 10px}
+  :where(html:not(.vert)) .nav{top:0;height:100dvh}
+  :where(html:not(.vert)) .col-vista{top:16px}
+  :where(html:not(.vert)) .cab h1{font-size:30px;line-height:36px;margin-top:10px}
+  :where(html:not(.vert)) .franja{margin:6px 28px 0}
+  :where(html:not(.vert)) .nav{background:var(--tarjeta);border-right:0;padding:16px 12px}
+  :where(html:not(.vert)) .nav button{border-radius:28px;font-weight:600;padding:0 18px;gap:14px}
+  :where(html:not(.vert)) .nav button .i{padding:0;background:none!important;width:22px;height:22px}
+  :where(html:not(.vert)) .nav button[aria-current="page"]{background:var(--vino-suave);color:var(--cont);font-weight:800}
+  :where(html:not(.vert)) .nav button:hover:not([aria-current="page"]){background:var(--tarjeta2)}
+  :where(html:not(.vert)) .secc{margin-top:0}
+  :where(html:not(.vert)) .tarjeta{padding:16px 18px}
 }
 @media (hover:hover) and (min-width:1024px){
-  .seg button:hover:not([aria-pressed="true"]){background:var(--tarjeta)}
-  .btn:hover{background:var(--tarjeta)}
-  .btn.prin:hover{background:var(--vino-osc)}
+  :where(html:not(.vert)) .seg button:hover:not([aria-pressed="true"]){background:var(--tarjeta)}
+  :where(html:not(.vert)) .btn:hover{background:var(--tarjeta)}
+  :where(html:not(.vert)) .btn.prin:hover{background:var(--vino-osc)}
 }
 
 /* ---------- Colores por estado (17 nov 2026): blanco = pendiente (chip ámbar), verde suave = instalada ---------- */
@@ -624,24 +625,24 @@ html,body{font-family:'Google Sans Flex',system-ui,-apple-system,'Segoe UI',Robo
 .nuevaver{position:fixed;left:16px;right:16px;bottom:calc(100px + env(safe-area-inset-bottom));max-width:560px;margin:auto;z-index:60;display:flex;align-items:center;gap:8px;background:#382E2F;color:#FCEBEC;border-radius:16px;padding:8px 8px 8px 18px;font-size:15px;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity 200ms cubic-bezier(.2,0,0,1),transform 450ms cubic-bezier(.05,.7,.1,1)}
 .nuevaver.on{opacity:1;transform:none;pointer-events:auto}.nuevaver span{flex:1}
 .nuevaver button{border:0;background:none;color:#FFB3BB;font:inherit;font-weight:860;min-height:44px;padding:0 14px;border-radius:22px}
-@media (min-width:1024px){.nuevaver{bottom:28px}}
+@media (min-width:1024px){:where(html:not(.vert)) .nuevaver{bottom:28px}}
 .i.apps{fill:currentColor!important;stroke:none!important}
 .piso{border:1px solid #D3B8BC}
 .piso[aria-pressed="true"]{border-color:#FFCCD4}
 
 /* ---------- Pantalla completa en PC (23 nov 2026): encabezado y estado en una sola línea. El celular no cambia. ---------- */
 @media (min-width:1024px){
-  .arriba{display:flex;align-items:center;gap:16px;padding-right:28px}
-  .arriba .cab{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-rows:auto auto;column-gap:16px;align-items:center;padding:12px 0 12px 28px}
-  .arriba .cab .cab-fila{display:contents}
-  .arriba .cab .logo{grid-column:1;grid-row:1/3}
-  .arriba .cab .cab-izq{grid-column:4;grid-row:1/3}
-  .arriba .cab h1{grid-column:2;grid-row:1;margin:0;font-size:28px;line-height:1.15}
-  .arriba .cab .cab-sub{display:contents}
-  .arriba .cab #cabSub{grid-column:2;grid-row:2}
-  .arriba .cab .hora{grid-column:3;grid-row:1/3}
-  .arriba .franja{order:-1;flex:none;margin:0;max-width:40%}
-  .arriba .franja{order:0}
+  :where(html:not(.vert)) .arriba{display:flex;align-items:center;gap:16px;padding-right:28px}
+  :where(html:not(.vert)) .arriba .cab{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;grid-template-rows:auto auto;column-gap:16px;align-items:center;padding:12px 0 12px 28px}
+  :where(html:not(.vert)) .arriba .cab .cab-fila{display:contents}
+  :where(html:not(.vert)) .arriba .cab .logo{grid-column:1;grid-row:1/3}
+  :where(html:not(.vert)) .arriba .cab .cab-izq{grid-column:4;grid-row:1/3}
+  :where(html:not(.vert)) .arriba .cab h1{grid-column:2;grid-row:1;margin:0;font-size:28px;line-height:1.15}
+  :where(html:not(.vert)) .arriba .cab .cab-sub{display:contents}
+  :where(html:not(.vert)) .arriba .cab #cabSub{grid-column:2;grid-row:2}
+  :where(html:not(.vert)) .arriba .cab .hora{grid-column:3;grid-row:1/3}
+  :where(html:not(.vert)) .arriba .franja{order:-1;flex:none;margin:0;max-width:40%}
+  :where(html:not(.vert)) .arriba .franja{order:0}
 }
 </style>
 </head>
